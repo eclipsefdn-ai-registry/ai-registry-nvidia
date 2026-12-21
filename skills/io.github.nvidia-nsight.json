@@ -1,0 +1,8 @@
+{
+  "skillId": "io.github.nvidia-nsight",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://github.com/NVIDIA/nsight.git",
+    "path": "skills/nsight-systems"
+  }
+}

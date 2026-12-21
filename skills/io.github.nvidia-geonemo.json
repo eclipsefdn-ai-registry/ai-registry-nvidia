@@ -1,0 +1,16 @@
+{
+  "skillId": "io.github.nvidia-geonemo",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://github.com/NVIDIA/GeoNeMo.git",
+    "path": [
+      "skills/skills/geonemo-api-credentials",
+      "skills/skills/geonemo-mcp-credentials",
+      "skills/skills/geonemo-imagery-discovery",
+      "skills/skills/geonemo-change-analysis",
+      "skills/skills/geonemo-gkb-research",
+      "skills/skills/geonemo-gkb-publish",
+      "skills/skills/geonemo-report-generation"
+    ]
+  }
+}
