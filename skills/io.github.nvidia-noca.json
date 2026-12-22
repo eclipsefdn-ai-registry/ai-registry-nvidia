@@ -1,0 +1,8 @@
+{
+  "skillId": "io.github.nvidia-noca",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://github.com/NVIDIA/NOCA.git",
+    "path": "agent_skills/noca-cli"
+  }
+}

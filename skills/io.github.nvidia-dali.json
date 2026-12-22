@@ -1,0 +1,8 @@
+{
+  "skillId": "io.github.nvidia-dali",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://github.com/NVIDIA/DALI.git",
+    "path": ["skills/dali", "skills/data-loading-bottleneck"]
+  }
+}
